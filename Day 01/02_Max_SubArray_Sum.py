@@ -9,7 +9,7 @@ for i in range(0, len(nums)):
         maxi = max(maxi, sum)
 # print(maxi)
 
-# Optimal Approach
+# Optimal Approach (Kadane's Algorithm) (T.C. = O(n))
 n = len(nums)
 total = 0
 maxi = float("-inf")
