@@ -29,7 +29,7 @@ for i in range(0, count_2s):
 
 # print(nums)
       
-# optimal Approach (DNF(Dutch National Flag) Algorithm) (1 Pass) (T.C. = O(n))
+# optimal Approach (DNF(Dutch National Flag/ 3 pointer approach) Algorithm) (1 Pass) (T.C. = O(n))
 n = len(nums)
 high = n-1
 low = 0
