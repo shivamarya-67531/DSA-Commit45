@@ -30,7 +30,7 @@ def fun2(lis, n):
 
 # Method 2 (sorting) (T.C = O(nlog(n)))
 s_lis = sorted(lis)
-# freq = 1
+freq = 1
 def fun3(lis, n):
     for i in range(0, len(lis)):
         if s_lis[i] == s_lis[i-1]:
@@ -41,7 +41,7 @@ def fun3(lis, n):
             return s_lis[i]
     return -1
 
-# print(fun(lis, n))
+print(fun(lis, n))
 
 # Optimal Approch (Moore's Voting Algorithm) (T.C. = O(n))
 freq = 0
@@ -53,4 +53,4 @@ for i in range(1, len(lis)):
         freq +=1
     else:
         freq -=1
-print(ans)
+# print(ans)
